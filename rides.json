@@ -1,0 +1,579 @@
+[
+{
+"id": 1,
+"name": "Seven Dwarfs Mine Train",
+"park": "Magic Kingdom",
+"pass": "Single Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/seven-dwarfs-mine-train/"
+},
+{
+
+
+"id": 2,
+"name": "TRON Lightcycle / Run",
+"park": "Magic Kingdom",
+"pass": "Single Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/tron-lightcycle-run/"
+},
+{
+
+"id": 3,
+"name": "Big Thunder Mountain Railroad",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/big-thunder-mountain-railroad/"
+},
+{
+
+
+"id": 4,
+"name": "Jungle Cruise",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/jungle-cruise/"
+},
+{
+
+
+"id": 5,
+"name": "Peter Pan's Flight",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/peter-pan-flight/"
+},
+{
+
+
+
+"id": 6,
+"name": "Space Mountain",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/space-mountain/"
+},
+{
+
+
+"id": 7,
+"name": "Tiana's Bayou Adventure",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/tianas-bayou-adventure/"
+},
+{
+
+
+
+"id": 8,
+"name": "The Barnstormer",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/barnstormer-starring-great-goofini/"
+},
+{
+
+
+"id": 9,
+"name": "Buzz Lightyear's Space Ranger Spin",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/buzz-lightyear-space-ranger-spin/"
+},
+{
+
+
+"id": 10,
+"name": "Dumbo the Flying Elephant",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/dumbo-the-flying-elephant/"
+},
+{
+
+
+"id": 11,
+"name": "Haunted Mansion",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/haunted-mansion/"
+},
+{
+
+
+"id": 12,
+"name": "it's a small world",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/its-a-small-world/"
+},
+{
+
+
+"id": 13,
+"name": "Mad Tea Party",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/mad-tea-party/"
+},
+{
+
+
+"id": 14,
+"name": "The Magic Carpets of Aladdin",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/magic-carpets-of-aladdin/"
+},
+{
+
+
+"id": 15,
+"name": "The Many Adventures of Winnie the Pooh",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/many-adventures-of-winnie-the-pooh/"
+},
+{
+
+
+"id": 16,
+"name": "Mickey's PhilharMagic",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/mickeys-philharmagic/"
+},
+{
+
+
+
+
+"id": 17,
+"name": "Monsters Inc. Laugh Floor",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/monsters-inc-laugh-floor/"
+},
+{
+
+
+
+"id": 18,
+"name": "Pirates of the Caribbean",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/pirates-of-the-caribbean/",
+"note": "Scheduled to close for refurbishment beginning January 11, 2027."
+},
+{
+
+
+"id": 19,
+"name": "Tomorrowland Speedway",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/tomorrowland-speedway/"
+},
+{
+
+
+
+"id": 20,
+"name": "Under the Sea ~ Journey of The Little Mermaid",
+"park": "Magic Kingdom",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/magic-kingdom/under-the-sea-journey-of-the-little-mermaid/"
+},
+{
+
+
+
+"id": 21,
+"name": "Guardians of the Galaxy: Cosmic Rewind",
+"park": "EPCOT",
+"pass": "Single Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/guardians-of-the-galaxy-cosmic-rewind/"
+},
+{
+
+
+
+"id": 22,
+"name": "Frozen Ever After",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/frozen-ever-after/"
+},
+{
+
+
+"id": 23,
+"name": "Remy's Ratatouille Adventure",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/remys-ratatouille-adventure/"
+},
+{
+
+
+
+"id": 24,
+"name": "Test Track",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/test-track/"
+},
+{
+
+
+
+"id": 25,
+"name": "Disney and Pixar Short Film Festival",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/disney-pixar-short-film-festival/"
+},
+{
+
+
+"id": 26,
+"name": "Journey Into Imagination With Figment",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/journey-into-imagination-with-figment/"
+},
+{
+
+
+
+"id": 27,
+"name": "Living with the Land",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/living-with-the-land/"
+},
+{
+
+
+"id": 28,
+"name": "Mission: SPACE",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/mission-space/"
+},
+{
+
+
+
+"id": 29,
+"name": "The Seas with Nemo & Friends",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/seas-with-nemo-and-friends/"
+},
+{
+
+
+
+"id": 30,
+"name": "Soarin' Across America",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/soarin-across-america/"
+},
+{
+
+
+"id": 31,
+"name": "Spaceship Earth",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/spaceship-earth/"
+},
+{
+
+
+
+"id": 32,
+"name": "Turtle Talk With Crush",
+"park": "EPCOT",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/epcot/turtle-talk-with-crush/"
+},
+{
+
+
+
+"id": 33,
+"name": "Star Wars: Rise of the Resistance",
+"park": "Hollywood Studios",
+"pass": "Single Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/star-wars-rise-of-the-resistance/"
+},
+{
+
+
+"id": 34,
+"name": "Mickey & Minnie's Runaway Railway",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/mickey-minnies-runaway-railway/"
+},
+{
+
+
+
+"id": 35,
+"name": "Millennium Falcon: Smugglers Run",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/millennium-falcon-smugglers-run/"
+},
+{
+
+
+"id": 36,
+"name": "Rock 'n' Roller Coaster Starring The Muppets",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/rock-and-roller-coaster-starring-muppets/"
+},
+{
+
+
+
+"id": 37,
+"name": "Slinky Dog Dash",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 1,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/slinky-dog-dash/"
+},
+{
+
+
+
+"id": 38,
+"name": "Alien Swirling Saucers",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/alien-swirling-saucers/"
+},
+{
+
+
+
+"id": 39,
+"name": "Beauty and the Beast Live on Stage",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/entertainment/hollywood-studios/beauty-and-the-beast-live-on-stage/"
+},
+{
+
+
+
+"id": 40,
+"name": "Disney Jr. Mickey Mouse Clubhouse Live!",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/entertainment/hollywood-studios/disney-jr-mickey-mouse-clubhouse-live/"
+},
+{
+
+
+
+"id": 41,
+"name": "For the First Time in Forever: A Frozen Sing-Along Celebration",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/entertainment/hollywood-studios/frozen-sing-along-celebration/"
+},
+{
+
+
+
+"id": 42,
+"name": "Indiana Jones Epic Stunt Spectacular!",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/entertainment/hollywood-studios/indiana-jones-epic-stunt-spectacular/"
+},
+{
+
+"id": 43,
+"name": "The Little Mermaid – A Musical Adventure",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/entertainment/hollywood-studios/little-mermaid-musical-adventure/"
+},
+{
+
+
+
+"id": 44,
+"name": "Star Tours – The Adventures Continue",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/star-tours/"
+},
+{
+
+
+"id": 45,
+"name": "Toy Story Mania!",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/toy-story-mania/"
+},
+{
+
+
+"id": 46,
+"name": "The Twilight Zone Tower of Terror",
+"park": "Hollywood Studios",
+"pass": "Multi Pass",
+"tier": 2,
+"url": "https://disneyworld.disney.go.com/attractions/hollywood-studios/twilight-zone-tower-of-terror/"
+},
+{
+
+
+
+"id": 47,
+"name": "Avatar Flight of Passage",
+"park": "Animal Kingdom",
+"pass": "Single Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/avatar-flight-of-passage/"
+},
+{
+
+
+
+"id": 48,
+"name": "Expedition Everest – Legend of the Forbidden Mountain",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/expedition-everest/"
+},
+{
+
+
+
+"id": 49,
+"name": "Feathered Friends in Flight!",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/entertainment/animal-kingdom/feathered-friends/"
+},
+{
+
+
+
+"id": 50,
+"name": "Festival of the Lion King",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/entertainment/animal-kingdom/festival-of-the-lion-king/"
+},
+{
+
+
+
+"id": 51,
+"name": "Finding Nemo: The Big Blue... and Beyond!",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/entertainment/animal-kingdom/finding-nemo-big-blue-and-beyond/"
+},
+{
+
+
+
+"id": 52,
+"name": "Kali River Rapids",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/kali-river-rapids/"
+},
+{
+
+
+"id": 53,
+"name": "Kilimanjaro Safaris",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/kilimanjaro-safaris/"
+},
+{
+
+
+
+"id": 54,
+"name": "Naʻvi River Journey",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/navi-river-journey/"
+},
+{
+
+
+
+"id": 55,
+"name": "Zootopia: Better Zoogether!",
+"park": "Animal Kingdom",
+"pass": "Multi Pass",
+"tier": null,
+"url": "https://disneyworld.disney.go.com/attractions/animal-kingdom/zootopia-better-zoogether/"}
+]

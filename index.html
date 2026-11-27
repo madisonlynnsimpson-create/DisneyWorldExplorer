@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Walt Disney World Parks Explorer</title>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<header>
+<h1>Walt Disney World Parks Explorer</h1>
+<p>Discover the Magic!</p>
+
+</header>
+
+
+<nav>
+<a href="#home">Home</a>
+<a href="#parks">Parks</a>
+<a href="#attractions">Attractions</a>
+<a href="#favorites">Favorites</a>
+</nav>
+
+
+<main class="container">
+
+
+<section id="home">
+<h2>Welcome to Walt Disney World!</h2>
+<p>Explore the four Disney theme parks, discover exciting attractions, and save your favorite rides to help plan your magical vacation!</p>
+
+</section>
+
+<section id="weather">
+
+<h2>Orlando Weather</h2>
+<p id="weather-info">Weather information coming soon!</p>
+</section>
+
+
+<section id="parks">
+
+<h2>Explore the Parks</h2>
+
+<div class="park-grid">
+
+<article class="park-card">
+<img src="images/magic-kingdom.jpg" alt="Cinderella Castle at Magic Kingdom">
+
+<h3>Magic Kingdom</h3>
+<p>Experience classic Disney attractions and magical adventures.</p>
+</article>
+
+
+<article class="park-card">
+<img src="images/epcot.jpg" alt="Spaceship Earth at EPCOT">
+
+<h3>EPCOT</h3>
+<p>Explore different cultures, technology, and innovation.</p>
+</article>
+
+
+<article class="park-card">
+
+<img src="images/hollywood-studios.jpg" alt="Hollywood Studios theme park">
+
+<h3>Hollywood Studios</h3>
+<p>Step into the world of movies, Star Wars, and Toy Story.</p>
+</article>
+
+
+<article class="park-card">
+<img src="images/animal-kingdom.jpg" alt="Tree of Life at Animal Kingdom">
+
+<h3>Animal Kingdom</h3>
+<p>Discover wildlife, nature, and exciting adventures.</p>
+</article>
+
+
+</div>
+
+</section>
+
+
+<section id="attractions">
+
+<h2>Find Your Favorite Attractions</h2>
+
+<label for="search">Search rides and attractions:</label>
+<input type="search" id="search" class="form-control" placeholder="Enter a ride name">
+
+<label for="park-filter">Filter by park:</label>
+<select id="park-filter" class="form-select">
+<option value="all">All Parks</option>
+<option value="Magic Kingdom">Magic Kingdom</option>
+<option value="EPCOT">EPCOT</option>
+<option value="Hollywood Studios">Hollywood Studios</option>
+<option value="Animal Kingdom">Animal Kingdom</option>
+
+</select>
+
+<div id="ride-list"></div>
+</section>
+
+<section id="favorites">
+<h2>My Favorite Attractions</h2>
+<div id="favorites-list">
+<p>No favorites added yet.</p>
+
+</div>
+</section>
+
+
+</main>
+
+<footer>
+<p>Walt Disney World Parks Explorer</p>
+<p>Created by Madison Simpson | Final Project 2026</p>
+<p>Unofficial Disney vacation planning website.</p>
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

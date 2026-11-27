@@ -1,0 +1,319 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #f0f7ff;
+color: #243b53;
+margin: 0;
+}
+
+
+header {
+background: linear-gradient(135deg, #174875, #527fa8);
+color: white;
+text-align: center;
+padding: 45px 20px;
+border-bottom: 4px solid #c0c0c0;
+}
+
+
+header h1 {
+font-size: 36px;
+font-weight: bold;
+}
+
+
+header p {
+font-size: 20px;
+margin-bottom: 0;
+}
+
+
+nav {
+background-color: #17365d;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 10px;
+padding: 15px;
+}
+
+
+
+nav a {
+color: white;
+text-decoration: none;
+padding: 10px 20px;
+border-radius: 5px;
+transition: 0.3s;
+}
+
+
+
+nav a:hover,
+nav a:focus-visible {
+background-color: #dcecff;
+color: #17365d;
+}
+
+
+main {
+padding-top: 25px;
+padding-bottom: 25px;
+}
+
+
+
+section {
+background-color: white;
+padding: 25px;
+margin-bottom: 25px;
+border-radius: 12px;
+border: 1px solid #c0c0c0;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+
+h2 {
+color: #174875;
+margin-bottom: 20px;
+}
+
+
+h3 {
+color: #174875;
+font-size: 23px;
+}
+
+
+
+#home {
+text-align: center;
+background: linear-gradient(to bottom, #ffffff, #dcecff);
+padding: 40px 25px;
+}
+
+
+
+#weather {
+text-align: center;
+background-color: #e1efff;
+}
+
+
+.park-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 25px;
+}
+
+
+.park-card {
+background-color: #f8fbff;
+border: 1px solid #c0c0c0;
+border-radius: 12px;
+overflow: hidden;
+text-align: center;
+transition: 0.3s;
+}
+
+
+.park-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.park-card img {
+width: 100%;
+height: 230px;
+object-fit: cover;
+display: block;
+}
+
+
+
+.park-card h3 {
+margin-top: 15px;
+}
+
+
+
+.park-card p {
+padding: 0 15px 15px;
+}
+
+
+label {
+display: block;
+font-weight: bold;
+margin-bottom: 8px;
+}
+
+
+
+.form-control,
+.form-select {
+margin-bottom: 20px;
+border: 1px solid #8298ad;
+padding: 12px;
+}
+
+
+#ride-list {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 15px;
+}
+
+
+.ride-card {
+background-color: #f0f7ff;
+border: 1px solid #c0c0c0;
+border-radius: 10px;
+padding: 20px;
+}
+
+
+button {
+background-color: #174875;
+color: white;
+border: none;
+padding: 10px 18px;
+border-radius: 6px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+
+
+button:hover {
+background-color: #32618e;
+}
+
+
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+outline: 3px solid #3275b5;
+outline-offset: 3px;
+}
+
+
+#favorites {
+background-color: #e1efff;
+}
+
+
+footer {
+background-color: #17365d;
+color: white;
+text-align: center;
+padding: 25px;
+border-top: 4px solid #c0c0c0;
+}
+
+
+footer p {
+margin: 5px;
+}
+
+
+@media (max-width: 768px) {
+.park-grid {
+grid-template-columns: 1fr;
+}
+
+
+header h1 {
+font-size: 27px;
+}
+
+
+nav a {
+padding: 8px 12px;
+}
+
+section {
+padding: 18px;
+}
+
+
+.park-card img {
+height: 200px;
+}
+}
+
+
+
+.ride-card a {
+display: block;
+color: #174875;
+margin-bottom: 15px;
+font-weight: bold;
+}
+
+
+.ride-card a:hover {
+color: #32618e;
+}
+
+
+.ride-card button {
+width: 100%;
+margin-top: 10px;
+}
+
+
+#favorites-list {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 15px;
+}
+
+
+
+.ride-note {
+background-color: #fff3cd;
+color: #664d03;
+padding: 10px;
+border-radius: 5px;
+font-size: 14px;
+}
+
+
+
+#weather-info {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 8px;
+color: #174875;
+margin-bottom: 0;
+}
+
+
+.weather-temp {
+font-size: 48px;
+font-weight: bold;
+}
+
+
+
+.weather-condition {
+font-size: 22px;
+font-weight: bold;
+}
+
+
+
+#weather-info small {
+font-size: 12px;
+margin-top: 10px;
+}
+
+
+
+#weather-info a {
+color: #174875;
+}
